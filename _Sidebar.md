@@ -43,7 +43,7 @@
 
 # Scrum
 - [Plan for Sprint Planning](https://devtopia.esri.com/runtime/dotnet-api/wiki/Plan-for-dotNet-Sprint-Planning)
-- [Team Norms](https://devtopia.esri.com/runtime/dotnet-api/wiki/Plan-for-dotNet-Sprint-Planning)
+- [Team Norms](https://github.com/nidhikutest/Repo-1/wiki/Team-Norms)
 - [Retrospective 100.3](Retrospective-Summary-100.3)
 - [Retrospective Quartz Beta 1](Retrospective-Summary-Quartz-Beta-1)
 - [Retrospective Xamarin - CTP](Retrospective-Summary-Xamarin-Tech-Preview)
